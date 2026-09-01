@@ -8,7 +8,7 @@ import { setDarkMode } from '@/lib/feature/theme/themeSlice';
 import { RootState } from '@/lib/store';
 import { useRouter } from 'next/navigation';
 
-const index: React.FC = () => {
+const Home: React.FC = () => {
   const router = useRouter();
   const studentLogged = useAppSelector((state: RootState) => state.auth.student.logged);
   const instituteLogged = useAppSelector((state: RootState) => state.auth.institute.logged);
@@ -49,7 +49,7 @@ const index: React.FC = () => {
                             transition={{ delay: 0.3 }}
                             className="text-lg md:text-lg lg:text-xl font-serif mt-2"
                         >
-                            <p>We are glad, You're Here</p>
+                            <p>We are glad, You&apos;re Here</p>
                             <p></p>
                         </motion.div>
                     </div>
@@ -143,4 +143,4 @@ const index: React.FC = () => {
     );
 };
 
-export default index;
+export default Home;

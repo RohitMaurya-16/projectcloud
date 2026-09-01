@@ -205,7 +205,7 @@ const InteractiveCallToAction: React.FC = () => {
         <button
           className="inline-block bg-blue-500 text-white font-bold py-2 px-4 rounded transition-all duration-300 ease-in-out hover:bg-blue-600 text-lg shadow-lg"
         >
-          Be Part of India's Technical Revolution
+          Be Part of India&apos;s Technical Revolution
         </button>
       </Link>
     </section>

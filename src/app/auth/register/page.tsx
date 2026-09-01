@@ -75,7 +75,7 @@ const Register = () => {
                 <div className="hidden md:flex flex-col justify-center items-center bg-gradient-to-b from-indigo-500 to-blue-400 dark:from-indigo-700 dark:to-blue-900 p-10 w-1/2">
                     <img src="/svg/register.svg" alt="Sign up" className="w-64 mb-6" />
                     <h2 className="text-3xl font-bold text-white mb-2">Welcome!</h2>
-                    <p className="text-lg text-indigo-100 text-center">Join Project Cloud and be part of India's technical revolution.</p>
+                    <p className="text-lg text-indigo-100 text-center">Join Project Cloud and be part of India&apos;s technical revolution.</p>
                 </div>
                 {/* Form Panel */}
                 <div className="w-full md:w-1/2 p-8 md:p-12 flex flex-col justify-center">
