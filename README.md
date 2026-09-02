@@ -33,10 +33,6 @@ Project Cloud is an open-source platform that connects students and educational 
 ```npm run dev```
 6. Open http://localhost:3000 in your browser
    
-## create .env.local in 
-NEXT_PUBLIC_SUPABASE_URL="https://zlrmudpaeihldcsfigwh.supabase.co"
-NEXT_SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inpscm11ZHBhZWlobGRjc2ZpZ3doIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MjQ1MDA5OTgsImV4cCI6MjA0MDA3Njk5OH0.OW6tv8nTQy4IUwz6_nwZFgQMNQsCyrWhOSspoXJDSeY"
-
 
 ## 🤝 Contributing
 -> Narayan Verma
